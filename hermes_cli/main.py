@@ -7053,6 +7053,8 @@ For more help on a command:
             "openrouter",
             "nous",
             "openai-codex",
+            "opencode-zen",
+            "opencode-go",
             "copilot-acp",
             "copilot",
             "anthropic",
